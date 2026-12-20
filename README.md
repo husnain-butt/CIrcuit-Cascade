@@ -11,7 +11,6 @@ The project focuses on applying fundamental programming concepts through an inte
 - **Project Name:** Circuit Cascade
 - **Course:** Programming Fundamentals
 - **Language:** C++
-- **Phase:** Phase 2
 - **Platform:** Windows Console
 - **Development Environment:** Microsoft Visual Studio
 
